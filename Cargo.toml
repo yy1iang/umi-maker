@@ -1,0 +1,18 @@
+[package]
+name = "umi-maker"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+crossbeam-channel = "0.5"
+flate2 = "1"
+indicatif = "0.17"
+rand = "0.8"
+rayon = "1"
+memchr = "2"
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3
